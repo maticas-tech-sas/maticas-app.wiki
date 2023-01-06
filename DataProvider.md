@@ -11,4 +11,4 @@ This is the preferred class we use in the App when talking about requesting data
 
 ![AppApiClientUML](https://user-images.githubusercontent.com/58042964/210024566-550a7501-1887-4e4b-8c20-64350c665d2e.png)
 
-<img title="AppApiClient UML Diagram" alt="UML diagram of AppApiClient" url="https://user-images.githubusercontent.com/58042964/210024566-550a7501-1887-4e4b-8c20-64350c665d2e.png" width=50%>
+<img title="AppApiClient UML Diagram" alt="UML diagram of AppApiClient" url="https://user-images.githubusercontent.com/58042964/210024566-550a7501-1887-4e4b-8c20-64350c665d2e.png">
