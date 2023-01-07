@@ -9,4 +9,6 @@ This is the preferred class we use in the App when talking about requesting data
 
 ## _AppApiClient Class_
 
-<img title="AppApiClient UML Diagram" alt="UML diagram of AppApiClient" src="https://user-images.githubusercontent.com/58042964/210024566-550a7501-1887-4e4b-8c20-64350c665d2e.png" width=75% height=auto style="margin-left: auto;margin-right: auto;">
+This class is composed by a Queries object which holds the strings of the queries which should be made to the GraphQL server. In general the AppApiClient is used at log in to authenticate the user and get some initial data of the measured ambient variables, after log in it's only used to make periodic calls to get new measurements. To implement the GraphQL server we used the library <a href="https://pub.dev/packages/graphql_flutter">GraphQL Flutter</a>.
+
+<img title="AppApiClient UML Diagram" alt="UML diagram of AppApiClient" src="https://user-images.githubusercontent.com/58042964/210024566-550a7501-1887-4e4b-8c20-64350c665d2e.png" width=70% height=auto style="margin-left: auto;margin-right: auto;">
