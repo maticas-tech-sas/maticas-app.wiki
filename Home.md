@@ -10,5 +10,5 @@ Here you can see a general structure of how classes the main classes interact wi
 
 - [Data providing class](https://github.com/maticas-org/maticas-app/wiki/Data-providing-class)
 > - [DataProvider](https://github.com/maticas-org/maticas-app/wiki/Data-providing-class#dataprovider)
-> - [AppApiClient](https://github.com/maticas-org/maticas-app/wiki/Data-providing-class#clientdatabase-class)
-> - [ClientDatabase](https://github.com/maticas-org/maticas-app/wiki/Data-providing-class#appapiclient-class)
+> - [AppApiClient](https://github.com/maticas-org/maticas-app/wiki/Data-providing-class#appapiclient-class)
+> - [ClientDatabase](https://github.com/maticas-org/maticas-app/wiki/Data-providing-class#clientdatabase-class)
