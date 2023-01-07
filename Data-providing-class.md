@@ -8,6 +8,7 @@ This is the preferred class we use in the App when talking about requesting data
 
 ClientDatabase class manages and builds an SQLite database this is built using this library <a href="https://pub.dev/packages/sqflite_common_ffi">sqflite_common_ffi</a>, which supports SQLite database construction for Linux and Windows, we currently lack support for Android and iOS which can be achieved by extending with <a href="https://pub.dev/packages/sqflite">sqflite</a>. 
 
+<img title="ClientDatabase UML Diagram" alt="UML diagram of ClientDatabase" src="./.files/ClientDatabase.png" width=70% height=auto style="margin-left: auto;margin-right: auto;">
 
 ## _AppApiClient Class_
 
