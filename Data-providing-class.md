@@ -13,4 +13,4 @@ ClientDatabase class manages and builds an SQLite database this is built using t
 
 This class is composed by a Queries object which holds the strings of the queries which should be made to the GraphQL server. In general the AppApiClient is used at log in to authenticate the user and get some initial data of the measured ambient variables, after log in it's only used to make periodic calls to get new measurements. To implement the GraphQL client we used the library <a href="https://pub.dev/packages/graphql_flutter">GraphQL Flutter</a>.
 
-<img title="AppApiClient UML Diagram" alt="UML diagram of AppApiClient" src="https://user-images.githubusercontent.com/58042964/210024566-550a7501-1887-4e4b-8c20-64350c665d2e.png" width=70% height=auto style="margin-left: auto;margin-right: auto;">
+<img title="AppApiClient UML Diagram" alt="UML diagram of AppApiClient" src="./.files/AppApiClientUML.png" width=70% height=auto style="margin-left: auto;margin-right: auto;">
